@@ -1,0 +1,45 @@
+@font-face {
+  font-family: 'Lora';
+  font-style: italic;
+  font-weight: 400;
+  src: url(http://web.archive.org/web/20230312184259im_/https://fonts.gstatic.com/s/lora/v32/0QI8MX1D_JOuMw_hLdO6T2wV9KnW-MoFoq92mQ.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: italic;
+  font-weight: 700;
+  src: url(http://web.archive.org/web/20230312184259im_/https://fonts.gstatic.com/s/lora/v32/0QI8MX1D_JOuMw_hLdO6T2wV9KnW-C0Coq92mQ.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 400;
+  src: url(http://web.archive.org/web/20230312184259im_/https://fonts.gstatic.com/s/lora/v32/0QI6MX1D_JOuGQbT0gvTJPa787weuxJBkqg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 700;
+  src: url(http://web.archive.org/web/20230312184259im_/https://fonts.gstatic.com/s/lora/v32/0QI6MX1D_JOuGQbT0gvTJPa787z5vBJBkqg.ttf) format('truetype');
+}
+
+/*
+     FILE ARCHIVED ON 18:42:59 Mar 12, 2023 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 10:57:05 Feb 07, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.534
+  exclusion.robots: 0.016
+  exclusion.robots.policy: 0.008
+  esindex: 0.009
+  cdx.remote: 21.094
+  LoadShardBlock: 271.567 (6)
+  PetaboxLoader3.datanode: 251.765 (7)
+  load_resource: 322.412
+  PetaboxLoader3.resolve: 238.274
+*/
